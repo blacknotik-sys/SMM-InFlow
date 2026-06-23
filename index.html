@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InFlow | Content Control Center</title>
+    <style>
+        :root { --dark: #121212; --accent: #d35400; --text: #e0e0e0; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--dark); color: var(--text); margin: 0; padding: 20px; }
+        .container { max-width: 900px; margin: auto; }
+        header { text-align: center; margin-bottom: 40px; border-bottom: 2px solid var(--accent); padding-bottom: 20px; }
+        h1 { color: var(--accent); margin: 0; text-transform: uppercase; letter-spacing: 2px; }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card { background: #1e1e1e; padding: 20px; border-radius: 10px; border: 1px solid #333; transition: 0.3s; }
+        .card:hover { border-color: var(--accent); }
+        h3 { margin-top: 0; color: var(--accent); }
+        
+        .btn { display: block; background: var(--accent); color: white; padding: 12px; text-align: center; text-decoration: none; border-radius: 5px; margin-top: 10px; font-weight: bold; }
+        .btn:hover { background: #e67e22; }
+        
+        .note { background: #252525; padding: 15px; border-radius: 5px; margin-top: 20px; }
+        footer { text-align: center; margin-top: 50px; font-size: 0.8em; color: #666; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>InFlow Control Center</h1>
+        <p>Управление контентом и автоматизацией</p>
+    </header>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Инструменты</h3>
+            <a href="URL_ТВОЕЙ_ТАБЛИЦЫ" class="btn" target="_blank">Google Sheets (База)</a>
+            <a href="URL_ТВОЕГО_GLIDE_APP" class="btn" target="_blank">Glide App (Интерфейс)</a>
+            <a href="URL_MAKE_SCENARIO" class="btn" target="_blank">Make.com (Автоматизация)</a>
+        </div>
+
+        <div class="card">
+            <h3>Tone of Voice (Напоминание)</h3>
+            <div class="note">
+                <small>Стиль InFlow: атмосферный, уверенный, слегка мрачный, искренний. Избегай клише, пиши как другу.</small>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Быстрые задачи</h3>
+            <ul>
+                <li>Проверить очередь в Make.com</li>
+                <li>Отредактировать черновики в Glide</li>
+                <li>Обновить Trend_Keywords в таблице</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>InFlow SMM Management System v1.0</p>
+    </footer>
+</div>
+
+</body>
+</html>
